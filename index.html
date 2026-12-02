@@ -4,52 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Md Shrayas Zaman Taif</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0e2a1c;--line:#e9f5e4;--chalk:#f4f8f1;--gold:#f2c230;--ink:#0a1a12;--muted:#a9c4b2;--card:#123826}
 *{box-sizing:border-box;margin:0}
-body{font-family:"Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--chalk);line-height:1.6;
-background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 80px,transparent 80px 160px)}
-h1,h2{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.03em}
+body{font-family:Arial,Helvetica,sans-serif;background:#0e2a1c;color:#f4f8f1;line-height:1.6}
+h1,h2{font-family:Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.03em}
 .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:64px 0 48px}
-.hero h1{font-size:clamp(3.2rem,9vw,6.4rem);line-height:.92}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:60px 0 40px}
+.hero h1{font-size:clamp(3rem,9vw,6rem);line-height:.95}
 .hero h1 span{color:var(--gold)}
-.hero p{color:var(--muted);font-size:1.15rem;max-width:34ch;margin-top:18px}
-.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.tags b{font-weight:600;border:2px solid var(--gold);color:var(--gold);padding:4px 14px;border-radius:99px;font-size:.95rem}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.btn{background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none;padding:10px 22px;border-radius:99px}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:34ch;margin-top:16px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.tags b{border:2px solid var(--gold);color:var(--gold);padding:4px 14px;border-radius:99px;font-size:.95rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{background:var(--gold);color:var(--ink);font-weight:bold;text-decoration:none;padding:10px 22px;border-radius:99px}
 .btn.alt{background:transparent;color:var(--gold);border:2px solid var(--gold)}
-.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:50% 50% 14px 14px/38% 38% 14px 14px;border:4px solid var(--gold);display:block}
-section{padding:36px 0}
-h2{font-size:2.4rem;color:var(--gold);margin-bottom:16px}
-.tablebox{overflow-x:auto;border-radius:14px;border:2px solid var(--line);background:var(--card)}
-table{width:100%;border-collapse:collapse;min-width:520px}
-th,td{padding:14px 18px;text-align:left}
-thead th{background:var(--gold);color:var(--ink);font-weight:600}
-tbody tr+tr td,tbody tr+tr th{border-top:1px solid rgba(233,245,228,.18)}
-tbody th{color:var(--muted);font-weight:600;width:34%}
-tbody tr:hover{background:rgba(242,194,48,.08)}
-td a{color:var(--gold)}
-.pos{display:inline-block;background:var(--line);color:var(--ink);border-radius:6px;padding:0 10px;font-weight:600;font-size:.9rem}
-footer{text-align:center;color:var(--muted);padding:40px 20px 56px;border-top:2px solid rgba(233,245,228,.15);margin-top:30px}
-a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.photo{max-width:320px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-
-<header class="hero">
-  <div>
-    <h1>Md Shrayas<br>Zaman <span>Taif</span></h1>
-    <p>From Rajshahi, Bangladesh. Football is how I spend my free time, on the pitch and on the screen.</p>
-    <div class="tags"><b>Rajshahi</b><b>Football lover</b><b>FC Barcelona</b></div>
-    <div class="btns">
-      <!-- CHANGE THE PHONE NUMBER BELOW (country code, no spaces, no +) -->
-      <a class="btn" href="tel:+8801XXXXXXXXX">Call me</a>
-      <a class="btn alt" href="https://wa.me/8801XXXXXXXXX">WhatsApp</a>
-    </div>
-  </div>
-  <div class="photo"><img alt="Portrait of Md Shrayas Zaman Taif" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABUOEBIQDRUSERIYFhUZHzQiHx0dH0AuMCY0TENQT0tDSUhUXnlmVFlyWkhJaY9qcnyAh4iHUWWUn5ODnXmEh4L/2wBDARYYGB8cHz4iIj6CVklWgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoL/wAARCADhALQDASIAAhEBAxEB/8QAGwAAAgMBAQEAAAAAAAAAAAAAAwQAAgUBBgf/xABBEAACAQMCAwUEBwYFAwUAAAABAgADBBESIQUxQRMiUWFxBjKBkRQjNEKhscEVM1Jy0fAkRGKCsiXh8TVDc4PC/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EAB0RAQEBAAMBAQEBAAAAAAAAAAABEQIhMRJBMlH/2gAMAwEAAhEDEQA/AEFstVs5AyQAQf0hKHA7msqkaQSM4M37OyWhTJqbt1B/v+9oy9daC4x3iNpltVjxt1w+vaH65Au+Ochp4pL55j/Fa1SrnX1MXrfuKY8jHASJ6byh5w
+.photo img,.fallback{width:100%;aspect-ratio:4/5;border-radius:50% 50% 14px 14px/38% 38% 14px 14px;border:4px solid var(--gold)}
+.photo img{object-fit:cover;display:block}
+.fallback{display:none;place-items:center;font-size:6rem;color:var(--gold);background:var(--card);font-family:Impact,sans-serif}
+section{padding:30px 0}
+h2{font-size:2.3rem;color:var(--gold);margin-bottom:14px}
+.tablebox{overflow-x:auto;border-radius:14px;border:2px
