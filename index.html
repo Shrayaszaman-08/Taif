@@ -1,85 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Md Shreyas Zaman Taif</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #f0f2f5;
-      font-family: Arial, sans-serif;
-    }
-    .card {
-      width: 340px;
-      background: #fff;
-      border-radius: 16px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.12);
-      overflow: hidden;
-      text-align: center;
-    }
-    .banner {
-      height: 100px;
-      background: linear-gradient(135deg, #1877f2, #42a5f5);
-    }
-    .avatar {
-      width: 120px;
-      height: 120px;
-      border-radius: 50%;
-      border: 4px solid #fff;
-      object-fit: cover;
-      object-position: 60% 40%;
-      margin-top: -60px;
-      background: #ddd;
-    }
-    .content { padding: 12px 24px 24px; }
-    h1 { margin: 8px 0 4px; font-size: 22px; color: #222; }
-    .fb-id { color: #1877f2; font-size: 14px; margin-bottom: 16px; }
-    .info {
-      text-align: left;
-      font-size: 14px;
-      color: #444;
-      border-top: 1px solid #eee;
-      padding-top: 12px;
-    }
-    .info p { margin: 6px 0; }
-    .info strong { color: #222; }
-    .btn {
-      display: inline-block;
-      margin-top: 16px;
-      padding: 10px 24px;
-      background: #1877f2;
-      color: #fff;
-      text-decoration: none;
-      border-radius: 8px;
-      font-size: 14px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Shrayas Zaman Taif</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e2a1c;--line:#e9f5e4;--chalk:#f4f8f1;--gold:#f2c230;--ink:#0a1a12;--muted:#a9c4b2;--card:#123826}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Hind Siliguri",system-ui,sans-serif;background:var(--bg);color:var(--chalk);line-height:1.6;
+background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 80px,transparent 80px 160px)}
+h1,h2{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.03em}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:64px 0 48px}
+.hero h1{font-size:clamp(3.2rem,9vw,6.4rem);line-height:.92}
+.hero h1 span{color:var(--gold)}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:34ch;margin-top:18px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.tags b{font-weight:600;border:2px solid var(--gold);color:var(--gold);padding:4px 14px;border-radius:99px;font-size:.95rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none;padding:10px 22px;border-radius:99px}
+.btn.alt{background:transparent;color:var(--gold);border:2px solid var(--gold)}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:50% 50% 14px 14px/38% 38% 14px 14px;border:4px solid var(--gold);display:block}
+section{padding:36px 0}
+h2{font-size:2.4rem;color:var(--gold);margin-bottom:16px}
+.tablebox{overflow-x:auto;border-radius:14px;border:2px solid var(--line);background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th,td{padding:14px 18px;text-align:left}
+thead th{background:var(--gold);color:var(--ink);font-weight:600}
+tbody tr+tr td,tbody tr+tr th{border-top:1px solid rgba(233,245,228,.18)}
+tbody th{color:var(--muted);font-weight:600;width:34%}
+tbody tr:hover{background:rgba(242,194,48,.08)}
+td a{color:var(--gold)}
+.pos{display:inline-block;background:var(--line);color:var(--ink);border-radius:6px;padding:0 10px;font-weight:600;font-size:.9rem}
+.note{color:var(--muted);font-size:.9rem;margin-top:10px}
+footer{text-align:center;color:var(--muted);padding:40px 20px 56px;border-top:2px solid rgba(233,245,228,.15);margin-top:30px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.photo{max-width:320px}}
+</style>
 </head>
 <body>
-  <div class="card">
-    <div class="banner"></div>
-    <img class="avatar" src="IMG-20260817-WA0098.jpg" alt="Md Shreyas Zaman Taif">
-    <div class="content">
-      <h1>Md Shreyas Zaman Taif</h1>
-      <div class="fb-id">Facebook ID: YOUR_FACEBOOK_ID</div>
+<div class="wrap">
 
-      <div class="info">
-        <p><strong>Location:</strong> Khulna, Bangladesh</p>
-        <p><strong>Occupation:</strong> YOUR OCCUPATION</p>
-        <p><strong>Email:</strong> YOUR EMAIL</p>
-        <p><strong>Phone:</strong> YOUR PHONE</p>
-        <p><strong>About:</strong> A short line about yourself.</p>
-      </div>
-
-      <a class="btn" href="https://www.facebook.com/YOUR_FACEBOOK_ID" target="_blank">
-        View Facebook Profile
-      </a>
+<header class="hero">
+  <div>
+    <h1>Md Shrayas<br>Zaman <span>Taif</span></h1>
+    <p>From Rajshahi, Bangladesh. Football is how I spend my free time, on the pitch and on the screen.</p>
+    <div class="tags"><b>Rajshahi</b><b>Football lover</b></div>
+    <div class="btns">
+      <!-- CHANGE THE PHONE NUMBER BELOW (use country code, no spaces in href) -->
+      <a class="btn" href="tel:+8801XXXXXXXXX">Call me</a>
+      <a class="btn alt" href="https://wa.me/8801XXXXXXXXX">WhatsApp</a>
     </div>
   </div>
+  <div class="photo"><img src="photo.jpg" alt="Portrait of Md Shrayas Zaman Taif"></div>
+</header>
+
+<section>
+  <h2>Player profile</h2>
+  <div class="tablebox"><table>
+    <thead><tr><th colspan="2">Matchday card</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Full name</th><td>Md Shrayas Zaman Taif</td></tr>
+      <tr><th scope="row">Hometown</th><td>Rajshahi, Bangladesh</td></tr>
+      <tr><th scope="row">Main interest</th><td>Football</td></tr>
+      <tr><th scope="row">Position</th><td><span class="pos">Midfield</span></td></tr>
+      <tr><th scope="row">Favorite club</th><td>Add your club here</td></tr>
+      <tr><th scope="row">Favorite player</th><td>Add your hero here</td></tr>
+      <!-- CHANGE THE PHONE NUMBER BELOW. To hide it, delete this whole row -->
+      <tr><th scope="row">Phone</th><td><a href="tel:+8801XXXXXXXXX">+880 1XXX-XXXXXX</a></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Football calendar</h2>
+  <div class="tablebox"><table>
+    <thead><tr><th>Day</th><th>Activity</th><th>Where</th></tr></thead>
+    <tbody>
+      <tr><td>Monday</td><td>Practice and fitness</td><td>Local field, Rajshahi</td></tr>
+      <tr><td>Wednesday</td><td>Friendly match with friends</td><td>Local field, Rajshahi</td></tr>
+      <tr><td>Friday</td><td>Watch the big match</td><td>Home or with friends</td></tr>
+      <tr><td>Saturday</td><td>Weekend game</td><td>Local field, Rajshahi</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+</div>
+<footer>Md Shrayas Zaman Taif &middot; Rajshahi, Bangladesh</footer>
 </body>
 </html>
