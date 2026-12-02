@@ -5,199 +5,46 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Md Shrayas Zaman Taif | Portfolio</title>
-
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #08111f;
-  color: #f4f7fb;
-  line-height: 1.7;
-}
-
-header {
-  padding: 22px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #101d30;
-  position: sticky;
-  top: 0;
-  z-index: 10;
-}
-
-.logo {
-  font-size: 23px;
-  font-weight: bold;
-  color: #5ee0a0;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 22px;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #5ee0a0;
-}
-
-.hero {
-  min-height: 90vh;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  padding: 60px 8%;
-  gap: 40px;
-  flex-wrap: wrap;
-}
-
-.hero-text {
-  max-width: 550px;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 6vw, 65px);
-  line-height: 1.2;
-  margin: 20px 0;
-}
-
-.hero h1 span {
-  color: #5ee0a0;
-}
-
-.hero p {
-  color: #a9b7c9;
-  font-size: 17px;
-}
-
-.hero img {
-  width: 310px;
-  height: 390px;
-  object-fit: cover;
-  object-position: center 38%;
-  border-radius: 25px;
-  border: 3px solid #5ee0a0;
-  box-shadow: 0 15px 45px #0008;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 25px;
-  padding: 12px 25px;
-  background: #5ee0a0;
-  color: #08111f;
-  text-decoration: none;
-  border-radius: 30px;
-  font-weight: bold;
-}
-
-section {
-  padding: 75px 8%;
-}
-
-.section-title {
-  font-size: 35px;
-  margin-bottom: 30px;
-  color: #5ee0a0;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
-}
-
-.card {
-  background: #14243a;
-  padding: 25px;
-  border-radius: 17px;
-  border: 1px solid #ffffff18;
-  transition: .3s;
-}
-
-.card:hover {
-  transform: translateY(-7px);
-  border-color: #5ee0a0;
-}
-
-.card h3 {
-  color: #5ee0a0;
-  margin-bottom: 12px;
-}
-
-.card p {
-  color: #b8c5d5;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  background: #14243a;
-  border-radius: 12px;
-  overflow: hidden;
-}
-
-th, td {
-  padding: 17px;
-  text-align: left;
-  border-bottom: 1px solid #ffffff18;
-}
-
-th {
-  color: #5ee0a0;
-  width: 35%;
-}
-
-td {
-  color: #e4eaf2;
-}
-
-footer {
-  text-align: center;
-  padding: 30px;
-  background: #101d30;
-  color: #a9b7c9;
-}
-
-@media(max-width:600px) {
-  header {
-    padding: 18px 5%;
-  }
-
-  nav a {
-    margin-left: 9px;
-    font-size: 12px;
-  }
-
-  .hero {
-    text-align: center;
-  }
-
-  .hero img {
-    width: 260px;
-    height: 330px;
-  }
-
-  section {
-    padding: 55px 5%;
-  }
-
-  th, td {
-    padding: 12px;
-    font-size: 14px;
-  }
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#08111f;color:#f4f7fb;line-height:1.7}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;background:#101d30;position:sticky;top:0;z-index:10;gap:20px;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:bold;color:#5ee0a0}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#5ee0a0}
+.hero{min-height:90vh;display:flex;justify-content:space-around;align-items:center;padding:60px 8%;gap:40px;flex-wrap:wrap}
+.hero-text{max-width:550px}
+.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.2;margin:20px 0}
+.hero h1 span{color:#5ee0a0}
+.hero p{color:#a9b7c9;font-size:17px}
+.hero img{width:310px;height:390px;object-fit:cover;object-position:center 38%;border-radius:25px;border:3px solid #5ee0a0;box-shadow:0 15px 45px #0008}
+.btn{display:inline-block;margin-top:25px;padding:12px 25px;background:#5ee0a0;color:#08111f;text-decoration:none;border-radius:30px;font-weight:bold}
+section{padding:75px 8%}
+.section-title{font-size:35px;margin-bottom:30px;color:#5ee0a0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{background:#14243a;padding:25px;border-radius:17px;border:1px solid #ffffff18;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:#5ee0a0}
+.card h3{color:#5ee0a0;margin-bottom:12px}
+.card p{color:#b8c5d5}
+.highlight{color:#5ee0a0;font-weight:bold}
+table{width:100%;border-collapse:collapse;background:#14243a;border-radius:12px;overflow:hidden}
+th,td{padding:17px;text-align:left;border-bottom:1px solid #ffffff18}
+th{color:#5ee0a0;width:35%}
+td{color:#e4eaf2}
+footer{text-align:center;padding:30px;background:#101d30;color:#a9b7c9}
+@media(max-width:600px){
+header{padding:18px 5%;justify-content:center}
+nav{justify-content:center;gap:14px}
+nav a{font-size:12px}
+.hero{text-align:center}
+.hero img{width:260px;height:330px}
+section{padding:55px 5%}
+th,td{padding:12px;font-size:14px}
+.section-title{font-size:29px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
@@ -210,146 +57,84 @@ footer {
   </nav>
 </header>
 
-<!-- HOME -->
 <div class="hero" id="home">
-
   <div class="hero-text">
-    <p style="color:#5ee0a0; letter-spacing:3px;">
-      WELCOME TO MY WEBSITE
-    </p>
-
-    <h1>
-      I'm Md Shrayas<br>
-      <span>Zaman Taif.</span>
-    </h1>
-
+    <p style="color:#5ee0a0;letter-spacing:3px;">WELCOME TO MY WEBSITE</p>
+    <h1>I'm Md Shrayas<br><span>Zaman Taif.</span></h1>
     <p>
-      Hello! I'm from Rajshahi, Bangladesh.
-      I'm passionate about football, creativity,
-      learning and exploring new things.
+      Hello! I'm a college student from Rajshahi, Bangladesh, studying at
+      Rajshahi Cantonment Public School and College. Football is one of my
+      biggest passions, and I enjoy the creativity, tactics and intelligence
+      behind the beautiful game.
     </p>
-
     <a href="#about" class="btn">Discover More →</a>
   </div>
-
-  <img src="profile.webp"
-       alt="Md Shrayas Zaman Taif">
-
+  <img src="profile.webp" alt="Md Shrayas Zaman Taif">
 </div>
 
-<!-- ABOUT -->
 <section id="about">
   <h2 class="section-title">About Me</h2>
-
   <div class="cards">
-
     <div class="card">
       <h3>👋 Who Am I?</h3>
-      <p>
-        My name is Md Shrayas Zaman Taif.
-        I come from Rajshahi, Bangladesh.
-      </p>
+      <p>My name is Md Shrayas Zaman Taif. I'm from Rajshahi, Bangladesh, and I'm currently a college student.</p>
     </div>
-
+    <div class="card">
+      <h3>🎓 My Education</h3>
+      <p>I'm studying at <span class="highlight">Rajshahi Cantonment Public School and College</span>. I believe learning is a continuous journey.</p>
+    </div>
     <div class="card">
       <h3>⚽ My Passion</h3>
-      <p>
-        Football is one of my biggest interests.
-        I love the tactics, creativity,
-        intelligence and excitement of the game.
-      </p>
+      <p>Football is one of my biggest interests. I love the tactics, creativity, intelligence and excitement of the game.</p>
     </div>
-
     <div class="card">
       <h3>🚀 My Mindset</h3>
-      <p>
-        I believe in learning, improving
-        and discovering new possibilities.
-      </p>
+      <p>I enjoy learning, improving, thinking creatively and discovering new possibilities.</p>
     </div>
-
   </div>
 </section>
 
-<!-- FOOTBALL -->
 <section id="football">
   <h2 class="section-title">My Football World ⚽</h2>
-
   <div class="cards">
-
+    <div class="card">
+      <h3>🐐 Favourite Player</h3>
+      <p><span class="highlight">Lionel Messi</span> is my favourite football player. His vision, close control, creativity and understanding of the game make him special to me.</p>
+    </div>
+    <div class="card">
+      <h3>🔵🔴 Favourite Club</h3>
+      <p><span class="highlight">FC Barcelona</span> is my favourite club. I admire its football identity, technical style and history.</p>
+    </div>
     <div class="card">
       <h3>🎯 Game Intelligence</h3>
-      <p>
-        Reading the game, understanding space
-        and making intelligent decisions
-        are what make football fascinating.
-      </p>
+      <p>Reading the game, understanding space and making intelligent decisions are what make football fascinating.</p>
     </div>
-
     <div class="card">
       <h3>🤝 Teamwork</h3>
-      <p>
-        Football is about teamwork,
-        communication and creating
-        opportunities together.
-      </p>
+      <p>Football is about teamwork, communication and creating opportunities together.</p>
     </div>
-
     <div class="card">
       <h3>🔥 The Beautiful Game</h3>
-      <p>
-        Every match tells a story.
-        Every pass, movement and decision
-        can change everything.
-      </p>
+      <p>Every match tells a story. Every pass, movement and decision can change everything.</p>
     </div>
-
   </div>
-
-  <h3 style="margin-top:35px; color:#5ee0a0;">
-    My Football Philosophy
-  </h3>
-
-  <p style="font-size:20px; margin-top:10px;">
-    "Football is played with the feet,
-    but understood with the mind."
-  </p>
+  <h3 style="margin-top:35px;color:#5ee0a0;">My Football Philosophy</h3>
+  <p style="font-size:20px;margin-top:10px;">"Football is played with the feet, but understood with the mind."</p>
 </section>
 
-<!-- PROFILE TABLE -->
 <section id="profile">
   <h2 class="section-title">Personal Profile</h2>
-
   <table>
-    <tr>
-      <th>Full Name</th>
-      <td>Md Shrayas Zaman Taif</td>
-    </tr>
-
-    <tr>
-      <th>Location</th>
-      <td>Rajshahi, Bangladesh 🇧🇩</td>
-    </tr>
-
-    <tr>
-      <th>Interest</th>
-      <td>Football ⚽</td>
-    </tr>
-
-    <tr>
-      <th>Hobby</th>
-      <td>Following and enjoying football</td>
-    </tr>
-
-    <tr>
-      <th>Personality</th>
-      <td>Curious and creative</td>
-    </tr>
-
-    <tr>
-      <th>Website</th>
-      <td>Personal Portfolio</td>
-    </tr>
+    <tr><th>Full Name</th><td>Md Shrayas Zaman Taif</td></tr>
+    <tr><th>Location</th><td>Rajshahi, Bangladesh 🇧🇩</td></tr>
+    <tr><th>Education</th><td>College Student</td></tr>
+    <tr><th>Institution</th><td>Rajshahi Cantonment Public School and College</td></tr>
+    <tr><th>Favourite Player</th><td>Lionel Messi 🐐</td></tr>
+    <tr><th>Favourite Club</th><td>FC Barcelona 🔵🔴</td></tr>
+    <tr><th>Main Interest</th><td>Football ⚽</td></tr>
+    <tr><th>Hobby</th><td>Following and enjoying football</td></tr>
+    <tr><th>Personality</th><td>Curious and creative</td></tr>
+    <tr><th>Website</th><td>Personal Portfolio</td></tr>
   </table>
 </section>
 
